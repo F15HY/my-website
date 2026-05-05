@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jouan's Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+
+    header {
+      background: #1f2937;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #111827;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 850px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #1f2937;
+    }
+
+    .project-card {
+      background: #f9fafb;
+      padding: 15px;
+      margin: 12px 0;
+      border-left: 5px solid #2563eb;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Hi, I'm Jouan</h1>
+    <p>Mechanical Engineering Student | ML Projects | Research Portfolio</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Welcome to my website. This is a simple static website made with only
+      HTML, CSS, and JavaScript. You can use it as a portfolio, resume page,
+      research page, or project showcase.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Denoising Autoencoder</h3>
+      <p>Used convolutional neural networks to remove noise from microstructure images.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Optimal Diet Problem</h3>
+      <p>Used linear programming to minimize food cost while meeting nutrition constraints.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Scaling Laws</h3>
+      <p>Analyzed model performance as training compute and pruning changed.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your-email@example.com</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Jouan Yu. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent =
+        "Thanks for visiting my website!";
+    }
+  </script>
+</body>
+</html>
